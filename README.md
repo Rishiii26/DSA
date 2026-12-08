@@ -70,6 +70,7 @@ This repository is a work in progress and will be updated regularly as I solve n
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Rishiii26/DSA/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/Rishiii26/DSA/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Rishiii26/DSA/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Rishiii26/DSA/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0204-count-primes](https://github.com/Rishiii26/DSA/tree/main/0204-count-primes/) | Medium |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Rishiii26/DSA/tree/main/0442-find-all-duplicates-in-an-array/) | Medium |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Rishiii26/DSA/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
@@ -80,6 +81,7 @@ This repository is a work in progress and will be updated regularly as I solve n
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Rishiii26/DSA/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/Rishiii26/DSA/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Rishiii26/DSA/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Rishiii26/DSA/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/Rishiii26/DSA/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
@@ -148,6 +150,7 @@ This repository is a work in progress and will be updated regularly as I solve n
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0125-valid-palindrome](https://github.com/Rishiii26/DSA/tree/main/0125-valid-palindrome/) | Easy |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Rishiii26/DSA/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0344-reverse-string](https://github.com/Rishiii26/DSA/tree/main/0344-reverse-string/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
